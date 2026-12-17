@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Crab
+comment0.text=\r\n\ David\ Pla\ Cort\u00E9s\r\n\ Pavel\ Naumov\ Mogylko\r\n\ El\ cangrejo\ se\ mueve,\ cambia\ de\ direcci\u00F3n\ al\ presionar\ las\ flechas\ de\ derecha\ e\ izquierda\r\n\ Cuando\ choca\ con\ un\ gusano\ se\ lo\ come\r\n\ Si\ el\ gusano\ comido\ es\ un\ gusano\ especial,\ aumenta\ el\ tiempo\ de\ juego\r\n
+comment1.params=
+comment1.target=void\ act()
+numComments=2
